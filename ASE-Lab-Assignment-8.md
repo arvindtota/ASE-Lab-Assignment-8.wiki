@@ -20,7 +20,7 @@
 ## The desired text has to be entered in the given text field and the user has to click the 'Translate' button to translate the entered text to Spanish language, which can be seen from the below image:
 ![](https://github.com/arvindtota/ASE-Lab-Assignment-8/blob/master/Documentation/n3.PNG)
 
-## Sentiment Analysis:
+## Sentiment Analysis API:
 ## The emotion of the text entered will be analysed when the user clicks the translated text hyperlink, which can be observed from the image below:
 ![](https://github.com/arvindtota/ASE-Lab-Assignment-8/blob/master/Documentation/n4.PNG)
 
